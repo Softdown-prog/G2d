@@ -173,3 +173,7 @@ Antes de começar o código do jogo, criar:
 - `docs/MVP-ROADMAP.md`
 
 Esses documentos serão a fonte de verdade inicial para gameplay, direção visual e escopo.
+
+## Contato para licenciamento
+
+Para consultas sobre licenciamento de materiais de titularidade da Softdown, escreva para **softloady@gmail.com**. As licenças e permissões existentes permanecem inalteradas.
